@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research repository, cite the specific version or report used and include its access date."
+title: "Iran National Recovery & Social Welfare Research"
+type: software
+authors:
+  - name: "ForgeBlue Research"
+    affiliation: "Independent research initiative"
+repository-code: "https://github.com/forgeblueai/iran-national-recovery"
+abstract: "An independent, nonpartisan research initiative examining evidence-based pathways to improve welfare and sustainable development in Iran."
+keywords:
+  - Iran
+  - social welfare
+  - public policy
+  - economic recovery
+  - governance
+  - evidence-based research
+license: "NOASSERTION"
