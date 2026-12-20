@@ -38,10 +38,10 @@ The following workbook values agree with the corresponding figures in the PDF's 
 | Employment share: agriculture | 4-2 / 4-5 | 13.9% | 13.9% | Match |
 | Employment share: industry | 4-2 | 33.3% | 33.3% | Match |
 | Employment share: services | 4-2 | 52.7% | 52.7% | Match |
-| Private-sector employment share | 4-7 | 85.6% (table series) | 85.9% (summary) | **Not same table/year/value; investigate definition/table scope** |
-| Public-sector employment share | 4-7 | 14.4% (table series) | 14.1% (summary) | **Not same table/year/value; investigate definition/table scope** |
+| Private-sector employment share | 4-7 | 85.9% | 85.9% | Match |
+| Public-sector employment share | 4-7 | 14.1% | 14.1% | Match |
 
-Important qualification: the summary reports private/public employment shares of 85.9% / 14.1%, while table 4-7's 1403 row reports 85.6% / 14.4%. This is a material internal publication discrepancy requiring resolution against the page image, source table, and underlying production file. The two values must not be silently harmonized. The summary may refer to a different classification or table scope, but that explanation is not established by the current evidence.
+The table 4-7 1403 row reports 85.9% private-sector employment and 14.1% public-sector employment, matching the PDF introductory summary. The earlier apparent discrepancy was caused by reading the 1402 column instead of 1403 during the initial workbook check; it is corrected here. This is a useful reminder that multi-year table headers must be explicitly mapped before extracting values.
 
 The PDF summary and table 4-2 values listed above were extracted from the same distributed PDF that is paired with the workbook. Agreement between two artifacts from one distributor is a consistency check, **not independent corroboration of issuer authenticity**.
 
@@ -97,7 +97,7 @@ The workbook contains values such as `000` and `//`. They must be preserved as d
 
 | Finding | Severity | Disposition |
 |---|---|---|
-| R-01: summary/table private-public share discrepancy | Major | OPEN — investigate before using either value as a canonical indicator |
+| R-01: initial private/public share mismatch was a column-alignment error (1402 read instead of 1403) | Closed in this pass | Corrected after inspecting the full two-row header; 1403 values match PDF summary |
 | R-02: age-universe and youth-band breaks | Major | OPEN — encode structural breaks in indicator metadata |
 | R-03: historical Tehran/Alborz coverage | Major | OPEN — retain province comparability caveat |
 | R-04: survey and administrative data mixed in chapter | Major | OPEN — separate source lineage by table |
