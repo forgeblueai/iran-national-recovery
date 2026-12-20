@@ -1,0 +1,32 @@
+name: Research question
+description: Propose a research question or evidence gap
+title: "[Research question]: "
+labels: ["research-question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: State a precise, answerable question.
+    validations:
+      required: true
+  - type: textarea
+    id: welfare
+    attributes:
+      label: Welfare relevance
+      description: Identify affected populations and outcomes.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Existing evidence and counter-evidence
+      description: Link primary sources where possible.
+    validations:
+      required: false
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Data and methodological limitations
+    validations:
+      required: false
